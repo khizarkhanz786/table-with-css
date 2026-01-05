@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+    height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  flex-direction: column;
+  
+}
+h1 { 
+    color: white;
+    margin-bottom: 30px;
+   
+}
+table {
+  width: 50%;
+   border: 2px solid gray;
+  text-align: center;
+  color: white;
+  font-weight: 400;
+}
+td:hover{
+    background-color: aqua;
+    color: black;
+    transition: 0.5s;
+    border-radius: 5px;
+    
+}
+th,td{
+    border: 1px solid gray;
+    text-transform: capitalize;
+
+}
+th{
+    padding: 5px;
+}
+ #first{
+    background-color: white;
+    color: black;
+}
+#second{
+    background-color: goldenrod;
+    color: white;
+}
+#third{
+    background-color: red;
+    color: white;
+}
+#fourth{
+    background-color: #54c4f0;
+    color: white;
+   
+}
+#num{ color: goldenrod;
+padding: 4px;
+ font-weight: bold;
+}
+#secnum{
+    color: red;
+     font-weight: bold;
+}
+#threenum{
+    color:#54c4f0 ;
+     font-weight: bold;
+}
+.icon{
+    font-weight: bolder;
+    color: goldenrod
+}
+#icon{
+    font-weight: bolder;
+    color: goldenrod
+}
+#secicon{
+ font-weight: bolder;
+    color: goldenrod
+}
+#tricon{
+     font-weight: bolder;
+    color: goldenrod
+}
+.btn td{
+    padding: 5px;
+    
+}
+button {
+    padding: 5px;
+    width: 80%;
+    border-radius: 20px;
+    background-color: red;
+    color: white;
+    text-transform: capitalize  ;
+}
+td {
+    padding: 10px;
+}
